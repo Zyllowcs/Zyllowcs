@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS nuance_protect_bans (
+    id INT NOT NULL AUTO_INCREMENT,
+    identifiers LONGTEXT NOT NULL,
+    tokens LONGTEXT NOT NULL,
+    reason VARCHAR(255) NOT NULL,
+    staff VARCHAR(128) NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    expires_at TIMESTAMP NULL DEFAULT NULL,
+    active TINYINT NOT NULL DEFAULT 1,
+    PRIMARY KEY (id),
+    KEY idx_active (active)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
