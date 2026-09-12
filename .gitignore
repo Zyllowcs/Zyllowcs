@@ -1,3 +1,5 @@
 nuance-protect/data/bans.json
 nuance-protect/data/logs.json
+__pycache__/
+*.pyc
 .DS_Store
