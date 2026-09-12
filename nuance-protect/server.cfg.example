@@ -1,0 +1,7 @@
+# Placer APRÈS nuance (et oxmysql si utilisé)
+ensure nuance
+ensure nuance-protect
+ensure nuance-protect-wd
+
+add_ace group.admin zyllow.ac.admin allow
+add_ace group.admin zyllow.ac.bypass allow
